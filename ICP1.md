@@ -20,10 +20,12 @@
 
 * **Parsing user inputs via input()** : input() function in Version 3 stores input in the form of str. In version 2, in order to read input as string we have to use raw_input().
 
-* **xrange** : Xrange() is removed in python 3 instead range() is used.
+* **Range** : In python 2, range is a type of list. In python 3, range is a range object itself.
 
 * **Error Handling**: In python 3, error handling has slightly changed. ‘as’ keyword is now required for error handling in python 3.
 
 **Program Output:**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP1/Screenshots/code1.png)
+
+
