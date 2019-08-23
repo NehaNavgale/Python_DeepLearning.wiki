@@ -25,12 +25,12 @@
 * **Error Handling**: In python 3, error handling has slightly changed. ‘as’ keyword is now required for error handling in python 3.
 
 **Program Output:**
-code
+
+**Code**
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP1/Screenshots/code1.png)
-code
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP1/Screenshots/code2.png)
 
-Input
+**Output**
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP1/Screenshots/output.png)
 
 
