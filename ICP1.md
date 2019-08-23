@@ -4,18 +4,24 @@
 
 ### Email: nn78d@mail.umkc.edu
 
+### Class id: 26
+
 ***
 
 **Differences between Python 2 and Python 3 version:**
 
-* **Division operator** : In version 2 '7/5' is rounded to 1 but in version3 the output is 1.4 the exact value.
+* **Print options** : In Python 2, print is a statement that does not need a parenthesis. In Python 3, print is a function and the values need to be written in parenthesis.
 
-* **Print function** : Braces are used for print function in version3. print('Hello') - v3 print Hello - v2
+* **Division operator** : In version 2, division of integers always return integer – 5/2=2. But in version 3, division of integers may result in float – 5/2=2.5.
 
-* **Unicode** : In Python 2, implicit str type is ASCII. But in Python 3.x implicit str type is Unicode.
+* **Unicode** : In version 2, strings are stored as ASCII by default. Prefix string with u to make unicode string. But in version 3 str type is Unicode by default.
 
-* **xrange** : Xrange() is removed in v3 instead range() is used.
+* **Unequal operations** : In Python 2, <> operator is used for not equal. In Python 3,  ! operator is used for not equal
 
-* **Error Handling**: In python 3.x, ‘as’ keyword is required fro error handling in version2 it is not used. try: trying_to_check_error except NewError as err: # 'as' is used in Python 3.x print (err, 'Error Caused')
+* **Parsing user inputs via input()** : input() function in Version 3 stores input in the form of str. In version 2, in order to read input as string we have to use raw_input().
+
+* **xrange** : Xrange() is removed in python 3 instead range() is used.
+
+* **Error Handling**: In python 3, error handling has slightly changed. ‘as’ keyword is now required for error handling in python 3.
 
 **Program Output:**
