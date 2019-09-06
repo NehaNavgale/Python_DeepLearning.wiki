@@ -28,4 +28,20 @@
   Using NumPy create random vector of size 15 having only Integers in the range 1-20. Write a program to replace 
   the maximum value in the vector by 0.
 
-**Program Output:**
+**Code:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP3/Screenshots/employee.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP3/Screenshots/fullTimeEmployee.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP3/Screenshots/webScraping.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP3/Screenshots/numpPy.png)
+
+**Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP3/Screenshots/employeeOutput.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP3/Screenshots/webScrapingtOutput.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP3/Screenshots/numPyOutput.png)
