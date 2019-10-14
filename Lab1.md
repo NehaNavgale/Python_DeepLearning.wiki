@@ -24,7 +24,7 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 4. Use Beautiful Soap to find comparison of the clustering algorithms from web page (https://scikit- learn.org/stable/modules/clustering.html#clustering)
 5. Perform three classification algorithms Naïve Bayes, SVM and KNN on any dataset.
 6. Apply  K-means  on  the  dataset and report which K is the best using the elbow method.
-7. Write a program in which take an Input file, use the simple approach below to summarize a text file:Link to input file: https://umkc.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrwa. Read the data from a fileb. Tokenize the text into words and apply lemmatization technique on each word.c. Find all the trigrams for the words.d. Extract the top 10 of the most repeated trigrams based on their count.e. Go through the text in the filef. Find all the sentences with the most repeated trigrams. Extract those sentences and concatenate h. Print the concatenated result
+7. Write a program in which take an Input file, use the simple approach below to summarize a text file, Read the data, Tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate, print the concatenated result
 8. Create Multiple Regression by choosing a dataset of your choice. Evaluate the model  using  RMSE  and  R2.
 
 ## Approaches/Methods
@@ -42,7 +42,11 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task1_code.png)
+
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task1_output.png)
 
 ### 2. Create a dictionary with keys as names and values from tuples.
 
@@ -58,7 +62,15 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Steps:**
 
+* Created following classes: flight, employee, passenger, baggage, fare and ticket. 
+* Passenger class will take input from user through console.
+* Baggage class will act as the parent class for Fare class to calculate cost of ticket. 
+* Cost is fixed if purchasing at counter and varies if buying in online using random function. 
+* Using multiple inheritance concept ticket class will inherit properties of both Passenger and Fare class will calculate final cost for passenger.
+
 **Code:**
+
+
 
 **Output:**
 
@@ -74,13 +86,29 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Steps:**
 
+* Get the html from the link: https://scikit- learn.org/stable/modules/clustering.html#clustering
+* Get the parsed text using Beautiful Soap library
+* Get the table from the parsed html using 'table' tag
+* Get the headings in table using 'thead' tag and display the headings by looping through all 'th' in 'thead'
+* Get the content by checking 'tr' and display the contents by by looping through all 'td' in each 'tr'
+
 **Code:**
+
+
 
 **Output:**
 
 ### 5. Perform three classification algorithms Naïve Bayes, SVM and KNN on any dataset.
 
 **Steps:**
+
+* Took the adult dataset from link: https://archive.ics.uci.edu/ml/datasets/Adult. We took this dataset to predict whether income exceeds $50K/yr based on census data
+* Extracted the training features and dependent variable (class) from the dataset
+* Checked for missing values. In the dataset we found 0 missing values
+* Added the code to eliminate the NAN values
+* Converted categorical variable into dummy/indicator variables using 'get_dummies' method of pandas
+* Split the data into test and training data.
+* Trained the model by applying three classification methods ('Naive Bayes', SVM and KNN) and find the score by passing the test data to trained model
 
 **Code:**
 
@@ -90,13 +118,27 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Steps:**
 
+* Took the winequality_white dataset from : https://www.kaggle.com/maitree/wine-quality-selection#winequality-white.csv, to find the quality of wine based on some features
+* Handled null values, in this dataset we didn't find any null values
+* Code to handle the missing values
+* Then we find the most correlated features
+* Preprocessed the data
+* Using elbow method to know the number of clusters and we found that the number of clusters in this dataset is 2.
+
 **Code:**
 
 **Output:**
 
-### 7. Write a program in which take an Input file, use the simple approach below to summarize a text file:Link to input file: https://umkc.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrwa. Read the data from a fileb. Tokenize the text into words and apply lemmatization technique on each word.c. Find all the trigrams for the words.d. Extract the top 10 of the most repeated trigrams based on their count.e. Go through the text in the filef. Find all the sentences with the most repeated trigrams. Extract those sentences and concatenate h. Print the concatenated result
+### 7. Write a program in which take an Input file, use the simple approach below to summarize a text file, Read the data, Tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate, print the concatenated result
 
 **Steps:**
+
+* Reading an input text file
+* Used tokenize() to split the text into word tokens and sentence tokens and stored it in tokenize txt file
+* Used wordnetlemmatizer() function from natural language processing toolkit to split the words according to parts of speech  and stored it in lemmatize txt file.
+* Performed trigram and split the sentences to the groups of 3 words and stored it in trigram txt file.
+* Checked the frequency of trigrams and counted the occurrence, based on count we fetched the top 10 most repeated trigram.
+* We took the most repeated trigram and found its occurrence in each sentence by iterating through the sentence and Concatenated the result and displayed it. 
 
 **Code:**
 
