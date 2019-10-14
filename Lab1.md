@@ -70,9 +70,15 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task3_airline_booking_code1.png)
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task3_airline_booking_code2.png)
 
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task3_airline_booking_output1.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task3_airline_booking_output2.png)
 
 ### Library Management System
 
@@ -94,9 +100,11 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Code:**
 
-
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task4_code.png)
 
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task4_output.png)
 
 ### 5. Perform three classification algorithms Naïve Bayes, SVM and KNN on any dataset.
 
@@ -112,7 +120,13 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task5_code1.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task5_code2.png)
+
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task5_output.png)
 
 ### 6. Apply  K-means  on  the  dataset and report which K is the best using the elbow method.
 
@@ -127,7 +141,11 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task6_code.png)
+
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task6_output.png)
 
 ### 7. Write a program in which take an Input file, use the simple approach below to summarize a text file, Read the data, Tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate, print the concatenated result
 
@@ -142,8 +160,31 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_code.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_code2.png)
+
 **Output:**
 
+Input Text:
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_input.png)
+
+Tokenize Text:
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_tokenize.png)
+
+Trigram Text:
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_trigram.png)
+
+Top 10 Trigram:
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_top10trigram.png)
+
+Concatenated String :
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_concatentedArray.png)
 
 ### 8. Create Multiple Regression by choosing a dataset of your choice. Evaluate the model  using  RMSE  and  R2.
 
