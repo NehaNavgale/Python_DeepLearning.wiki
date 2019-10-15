@@ -10,34 +10,34 @@
 
 ## INTRODUCTION:
 
-Deep Learning is a sub-category of machine learning. Deep learning has supervised, unsupervised, and reinforcement learning in it. In this report we will apply some basic concepts of Python and some deep learning algorithms to solve classification and regression problems.
+Deep Learning is a sub-category of machine learning. Deep learning has supervised, unsupervised, and reinforcement learning in it. In this report we will apply some basic concepts of Python and deep learning algorithms to solve some problems.
 
-## Objective:
+## OBJECTIVE:
 
-Our objective is to use some concepts of Python such as Dictionary, Lists, Tuples, OOPs concept, web scrapping etc to solve some of the problems. Also we will be applying machine learning concepts such as classification, regression, clustering etc and will draw useful insights from it. Using above given concepts in Python and deep learning we will solve below given tasks:
+Our objective is to use some concepts of Python such as Dictionary, Lists, Tuples, OOPs concept, web scrapping etc to solve some of the problems. Also we will be applying machine learning concepts such as classification, regression, clustering etc and will draw useful insights from data. Using above given concepts in Python and deep learning we will solve below given tasks:
 
 1. Find a longest substring without repeating characters.
 2. Create a dictionary with keys as names and values from tuples.
 3. Write  a  python  program  to  create following  management systems:
    * Airline   Booking   Reservation   System
    * Library Management System
-4. Use Beautiful Soap to find comparison of the clustering algorithms from web page (https://scikit- learn.org/stable/modules/clustering.html#clustering)
+4. Use Beautiful Soap to find comparison of the clustering algorithms from web page (https://scikit-learn.org/stable/modules/clustering.html#clustering)
 5. Perform three classification algorithms Naïve Bayes, SVM and KNN on any dataset.
 6. Apply  K-means  on  the  dataset and report which K is the best using the elbow method.
-7. Write a program in which take an Input file, use the simple approach below to summarize a text file, Read the data, Tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate, print the concatenated result
+7. Write a program in which take an Input file, use the simple approach to summarize a text file, read the data, tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate and print the concatenated result.
 8. Create Multiple Regression by choosing a dataset of your choice. Evaluate the model  using  RMSE  and  R2.
 
-## Approaches/Methods
+## APPROACHES/METHODS
 
 ### 1. Find a longest substring without repeating characters
 
 **Steps:**
 
-* Take input string from user and pass the string to function 'findLongestSubstring'
+* Take input string from user and pass the string to function 'findLongestSubstring'.
 * In function we are checking the length of string and declared a dictionary temp to store the substring.
 * We are looping through the string till the length of string and checking if the character already exists in temp.
 * If not exists then add the character to temp.
-* If exists then increase the current length and again compare the index value with temp list
+* If exists then increase the current length and again compare the index value with temp list.
 * Perform this until find the max substring and display the output with the length.
 
 **Code:**
@@ -75,8 +75,8 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 * Created following classes: flight, employee, passenger, baggage, fare and ticket. 
 * Passenger class will take input from user through console.
 * Baggage class will act as the parent class for Fare class to calculate cost of ticket. 
-* Cost is fixed if purchasing at counter and varies if buying in online using random function. 
-* Using multiple inheritance concept ticket class will inherit properties of both Passenger and Fare class will calculate final cost for passenger.
+* Cost is fixed if purchasing at counter and varies if buying it online using random function. 
+* Using multiple inheritance concept ticket class will inherit properties of both Passenger and Fare class will calculate final cost for passenger's ticket.
 
 **Code:**
 
@@ -94,12 +94,11 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Steps:**
 
-* Created classes for Student, Libarary,Faculty.
-* Developed code for returning,requesting and displaying of books.
-* Initialized list of students,faculty and library with the values.
+* Created classes for Student, Library, Faculty.
+* Developed code for returning, requesting and displaying of books.
+* Initialized list of students, faculty and library with the values.
 * validated the user using the name in the list.
 * After validation displayed the options which redirects to the functionality of the library.
-
 
 **Code:**
 
@@ -109,24 +108,21 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagemnetsystem2.PNG)
 
-
-
-
 **Output:**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagementsystemoutput.PNG)
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagementsystemoutput1.PNG)
 
-### 4. Use Beautiful Soap to find comparison of the clustering algorithms from web page (https://scikit- learn.org/stable/modules/clustering.html#clustering)
+### 4. Use Beautiful Soap to find comparison of the clustering algorithms from web page (https://scikit-learn.org/stable/modules/clustering.html#clustering)
 
 **Steps:**
 
-* Get the html from the link: https://scikit- learn.org/stable/modules/clustering.html#clustering
+* Get the html from the link: https://scikit-learn.org/stable/modules/clustering.html#clustering
 * Get the parsed text using Beautiful Soap library
 * Get the table from the parsed html using 'table' tag
 * Get the headings in table using 'thead' tag and display the headings by looping through all 'th' in 'thead'
-* Get the content by checking 'tr' and display the contents by by looping through all 'td' in each 'tr'
+* Get the content by checking 'tr' and display the contents by looping through all 'td' in each 'tr'
 
 **Code:**
 
@@ -147,6 +143,9 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 * Converted categorical variable into dummy/indicator variables using 'get_dummies' method of pandas
 * Split the data into test and training data.
 * Trained the model by applying three classification methods ('Naive Bayes', SVM and KNN) and find the score by passing the test data to trained model
+* KNN has score of .74.
+* SVM linear has score 1.
+* Naive bayes classification has score .76.
 
 **Code:**
 
@@ -177,7 +176,7 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task6_output.png)
 
-### 7. Write a program in which take an Input file, use the simple approach below to summarize a text file, Read the data, Tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate, print the concatenated result
+### 7. Write a program in which take an Input file, use the simple approach to summarize a text file, read the data, tokenize the text into words and apply lemmatization technique on each word, find all the trigrams for the words, extract the top 10 of the most repeated trigrams based on their count, find all the sentences with the most repeated trigrams, extract those sentences and concatenate and print the concatenated result.
 
 **Steps:**
 
@@ -216,7 +215,7 @@ Concatenated String :
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/task7_concatentedArray.png)
 
-### 8. Create Multiple Regression by choosing a dataset of your choice. Evaluate the model  using  RMSE  and  R2.
+### 8. Create Multiple Regression by choosing a dataset of your choice. Evaluate the model using RMSE and R2.
 
 **Steps:**
 
@@ -236,3 +235,13 @@ Concatenated String :
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/MultipleRegressionoutput.PNG)
 
+## CONCLUSION:
+
+We learned how to apply deep learning concepts and algorithms to draw beautiful insights from data and predict the  output. By performing all the tasks we got hands on experience on Python and deep learning concepts.
+
+### Video: https://youtu.be/zu0DBYVBBc8
+https://youtu.be/vjjW4_pDspg
+https://youtu.be/NDWlrv1w2vA
+https://youtu.be/W0z8vQaG9mI
+
+### Github:
