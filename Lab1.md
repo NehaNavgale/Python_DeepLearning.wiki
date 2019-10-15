@@ -239,9 +239,16 @@ Concatenated String :
 
 We learned how to apply deep learning concepts and algorithms to draw beautiful insights from data and predict the  output. By performing all the tasks we got hands on experience on Python and deep learning concepts.
 
-### Video: https://youtu.be/zu0DBYVBBc8
+### Video: 
+
+https://youtu.be/zu0DBYVBBc8
+
 https://youtu.be/vjjW4_pDspg
+
 https://youtu.be/NDWlrv1w2vA
+
 https://youtu.be/W0z8vQaG9mI
 
 ### Github:
+
+https://github.com/NehaNavgale/Python_DeepLearning/tree/master/Lab1
