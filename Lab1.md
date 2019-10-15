@@ -52,9 +52,19 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Steps:**
 
+* The input is given in the task.
+* Initialized dictionary with list of tuples.
+* Storing the values of the list into a dictionary with key as name and (subject, marks) tuple as the value in the list.
+* Appending the key and value from list of tuples to dictionary.
+* Displaying the dictionary.
+
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/ListofTuplestodict.PNG)
+
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Tupletodictoutput.PNG)
 
 ### 3. Write  a  python  program  to  create following  management systems:
 
@@ -84,9 +94,29 @@ Our objective is to use some concepts of Python such as Dictionary, Lists, Tuple
 
 **Steps:**
 
+* Created classes for Student, Libarary,Faculty.
+* Developed code for returning,requesting and displaying of books.
+* Initialized list of students,faculty and library with the values.
+* validated the user using the name in the list.
+* After validation displayed the options which redirects to the functionality of the library.
+
+
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagementsystem.PNG)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagementsystem.PNG)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagemnetsystem2.PNG)
+
+
+
+
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagementsystemoutput.PNG)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/Libararymanagementsystemoutput1.PNG)
 
 ### 4. Use Beautiful Soap to find comparison of the clustering algorithms from web page (https://scikit- learn.org/stable/modules/clustering.html#clustering)
 
@@ -190,7 +220,19 @@ Concatenated String :
 
 **Steps:**
 
+* Took the heart dataset from kaggle.
+* Handled null values, in this dataset we didn't find any null values
+* Code to handle the missing values
+* Then we find the most correlated features
+* Preprocessed the data
+* Calculated the scores using R2 and RMSE.
+
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/MultipleRegression1.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/MultipleRegression2.PNG)
+
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab1/Documentation/Screenshots/MultipleRegressionoutput.PNG)
 
