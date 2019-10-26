@@ -30,7 +30,7 @@ Plot one of the images in the test data, and then do inferencing to check what i
 
 **Task 3:** 
 
-We had used 2 hidden layers and relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
+We had used 2 hidden layers and relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
 
 **Code**
 
@@ -38,6 +38,7 @@ We had used 2 hidden layers and relu activation. Try to change the number of hid
 
 **Output**
 
+The accuracy has been increased and loss decreased with adding more layers in neural network.
 
 **Bonus Task:** 
 
