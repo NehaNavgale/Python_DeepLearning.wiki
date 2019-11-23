@@ -52,3 +52,4 @@ Apply the code on spamdata set availablein thesourcecode (text classification on
 
 **Tensorboard**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/ICP12/Screenshots/TensorBoard.png)
