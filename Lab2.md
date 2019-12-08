@@ -55,9 +55,31 @@ https://www.kaggle.com/prasunroy/natural-images
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_code.png)
 
 **Output:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_output.png)
+
+TensorBoard: 
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_original.png)
+
+learning rate changed from 0.1 to 0.01
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_lr.png)
+
+batch size changed from 64 to 256
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_bs.png)
+
+changed from sgd to adam
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_optimizer.png)
+
+activation function from relu to sigmoid
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_af.png)
 
 ### 2. Implement Logistic Regression
 
@@ -69,9 +91,25 @@ https://www.kaggle.com/prasunroy/natural-images
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task2_code.png)
 
 **Output:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_output.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_original.png)
+
+changed epoch to 20 from 30
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_e.png)
+
+changed batch size from 256 to 32
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_bs.png)
+
+changed activation function from sigmoid to Softmax
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_af.png)
 
 ### 3. Implement the image classification with CNN model
 
@@ -85,9 +123,17 @@ https://www.kaggle.com/prasunroy/natural-images
 
 **Code:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_3_code.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_3_code2.png)
 
 **Output:**
 
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_3_output.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_3_acc.png)
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_3_loss.png)
 
 ### 4. Implement the text classification with CNN model
 
