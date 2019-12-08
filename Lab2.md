@@ -16,12 +16,15 @@ Deep Learning is a sub-category of machine learning. Deep learning has supervise
 
 Our objective is to use some concepts of Python such as Dictionary, Lists, Tuples, OOPs concept, web scrapping etc to solve some of the problems. Also we will be applying machine learning concepts such as classification, regression, clustering etc and will draw useful insights from data. Using above given concepts in Python and deep learning we will solve below given tasks:
 
-1. Build a Sequential model using keras to implement Linear Regression with any data set of your choice except the datasets being discussed in the class or used before 
-a. Show the graph on TensorBoardb. Plot the loss and then change the below parameter and report your view how the result changes in each case
-learning rate
-batch size
-optimizer
-activation function
+1. Build a Sequential model using keras to implement Linear Regression with any data set of your choice except the datasets being discussed in the class or used before
+ 
+  a. Show the graph on TensorBoard
+
+  b. Plot the loss and then change the below parameter and report your view how the result changes in each case
+  * learning rate
+  * batch size
+  * optimizer
+  * activation function
 
 2. Implement Logistic Regression on following dataset https://www.kaggle.com/ronitf/heart-disease-uci.
 a. Normalize the data before feeding it to the model
