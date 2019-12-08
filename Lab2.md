@@ -10,7 +10,7 @@
 
 ## INTRODUCTION:
 
-Deep Learning is a sub-category of machine learning. Deep learning has supervised, unsupervised, and reinforcement learning in it. In this report we will apply some advance concepts deep learning algorithms like Logistic Regression, CNN, LSTM, RNN etc, to solve some problems.
+Neural networks, a beautiful biologically-inspired programming paradigm which enables a computer to learn from observational data. Deep learning, a powerful set of techniques for learning in neural networks. Neural networks and deep learning currently provide the best solutions to many problems in image recognition, speech recognition, and natural language processing. In this report we will apply some concepts deep learning and neural network like Logistic Regression, CNN, LSTM, RNN, autoencoder etc, to solve below problems.
 
 ## OBJECTIVE:
 
@@ -61,23 +61,23 @@ https://www.kaggle.com/prasunroy/natural-images
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_output.png)
 
-TensorBoard: 
+**TensorBoard: **
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_original.png)
 
-learning rate changed from 0.1 to 0.01
+**We changed learning rate from 0.1 to 0.01 and observed that loss has been decreased slightly.**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_lr.png)
 
-batch size changed from 64 to 256
+**We changed batch size from 64 to 256 and observed that loss has been decreased**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_bs.png)
 
-changed from sgd to adam
+**By changing optimizer from sgd to adam, loss has been increased.**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_optimizer.png)
 
-activation function from relu to sigmoid
+**Changing activation function from relu to sigmoid decreased loss**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_af.png)
 
@@ -97,29 +97,29 @@ activation function from relu to sigmoid
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_output.png)
 
+**Tensorboard**
+
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_original.png)
 
-changed epoch to 20 from 30
+**Changed epoch to 20 from 30. Loss increased, accuracy decreased**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_e.png)
 
-changed batch size from 256 to 32
+**Changed batch size from 256 to 32. Observed good performance. Loss decreased and accuracy increased.**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_bs.png)
 
-changed activation function from sigmoid to Softmax
+**Changed activation function from sigmoid to Softmax. Loss increased, accuracy decreased.**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_2_af.png)
 
 ### 3. Implement the image classification with CNN model
 
 **Steps:**
-* We have selected monkey species dataset.
+* Out of two dataset given we took monkey species dataset.
 * Dataset contains images in the training folder and validation folder.
-* We have loaded the training dataset and the validation dataset into the dataframe, they are tokenized and stemmed with Snowball-Stemmer after removing the stopwords.
-* Both the datasets after preprocessing are stored in the dictionary.
-* words are converted into the vectors after tokenizing.
-* CNN model is created using the basic model and then we have used softmax as the activation function for the last layer. optimizer: Adam() batch size: 256 epochs: 5 Model is evaluated for accuracy and is saved finally.
+* Loaded the training dataset and the validation dataset into the pandas.
+* Created CNN model and used softmax activation function, batch-size: 32, optimizer: adam, epoch: 2.
 
 **Code:**
 
@@ -138,7 +138,6 @@ changed activation function from sigmoid to Softmax
 ### 4. Implement the text classification with CNN model
 
 **Steps:**
-
 
 1.Loading test and train datasets and basic visualization.
 
