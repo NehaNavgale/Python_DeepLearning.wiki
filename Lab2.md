@@ -140,10 +140,32 @@ changed activation function from sigmoid to Softmax
 **Steps:**
 
 
+1.Loading test and train datasets and basic visualization.
+
+2.Adding sentiment column to test dataset.
+
+3.Preprocessing and cleaning review.
+
+4.Seperating train and test dataset.
+
+5.Building the model and adding the convolutional layers.
+
+6.Fitting the model and Visualizing the loss and accuracy.
+
+
 **Code:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task4%20Code1.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/task4%20Code2.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task4%20code3.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task4code4.PNG)
 
 
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task4%20screenshot1.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task4%20Screenshot2.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task4%20Screenshot3.PNG)
 
 
 ### 5. Implement the text classification with LSTM model
@@ -183,9 +205,15 @@ Initially i have observed that CNN performs better than LSTM for this movie revi
 
 
 **Code:**
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task7%20Code1.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task7%20code2.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task7%20Code3.PNG)
 
 
 **Output:**
+
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task7%20Screenshot1.PNG)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task7%20screenshot2.PNG)
 
 
 
