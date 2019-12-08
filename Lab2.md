@@ -95,9 +95,17 @@ https://www.kaggle.com/prasunroy/natural-images
 ### 5. Implement the text classification with LSTM model
 
 **Steps:**
-
+1.Clean the dataset then tokenize the sentences ,lemmatize the words and created list of unique words.
+2.padding done to equalize the lengths of all input reviews because LSTM networks needs all inputs to be same.
+  length.
+3.Created the model and added the LSTM hidden layers.
+4.Created count of the number of epochs.
+5.Visualize learning curve. Here learning curve is not ideal. It should be much smoother as it decreases.
+As mentioned before, altering different hyper parameters especially learning rate can have a positive impact
+on accuracy and learning curve.
 
 **Code:**
+
 
 
 **Output:**
