@@ -62,7 +62,10 @@ https://www.kaggle.com/prasunroy/natural-images
 ### 2. Implement Logistic Regression
 
 **Steps:**
-
+* We used heart dataset. This database contains 76 attributes. 
+* We normalized the data between [0,1] before fitting it to model. 
+* Keras sequential model is created with 3 dense layers with activation function as 'relu' and 'sigmoid'.
+* We used Adam optimizer and epochs 30.
 
 **Code:**
 
