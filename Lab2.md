@@ -119,13 +119,11 @@ on accuracy and learning curve.
 
 ### 6. Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results. Tune the hyperparameters to attain good accuracy and show the results.
 
-**Steps:**
+Results of task4 and task5:
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/result.png)
+![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/result2.png)
 
-
-**Code:**
-
-
-**Output:**
+Initially i have observed that CNN performs better than LSTM for this movie review dataset based on various factors like Epochs and size of dataset is small.However,LSTM is better than CNN for text classification. finally, when i have changed the epochs as same for both then LSTM performs better than CNN.
 
 
 ### 7. Apply Autoencoders on MNIST dataset and show the encoding and decoding on a particular image. Make sure you document each and every line of the code. 
