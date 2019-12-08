@@ -47,7 +47,11 @@ https://www.kaggle.com/prasunroy/natural-images
 ### 1. Build a Sequential model using keras to implement Linear Regression
 
 **Steps:**
-
+* The dataset we took here is boston housing dataset. The Boston data frame has 506 rows and 14 columns.
+* We constructed a Keras sequential model. 
+* We added two layers with activation functions 'relu'. 
+* The optimizer we used is SGD() with learning rate 0.1 
+* We took epochs as 50 and batch size as 64.
 
 **Code:**
 
