@@ -76,7 +76,12 @@ https://www.kaggle.com/prasunroy/natural-images
 ### 3. Implement the image classification with CNN model
 
 **Steps:**
-
+* We have selected monkey species dataset.
+* Dataset contains images in the training folder and validation folder.
+* We have loaded the training dataset and the validation dataset into the dataframe, they are tokenized and stemmed with Snowball-Stemmer after removing the stopwords.
+* Both the datasets after preprocessing are stored in the dictionary.
+* words are converted into the vectors after tokenizing.
+* CNN model is created using the basic model and then we have used softmax as the activation function for the last layer. optimizer: Adam() batch size: 256 epochs: 5 Model is evaluated for accuracy and is saved finally.
 
 **Code:**
 
