@@ -204,11 +204,17 @@ Initially i have observed that CNN performs better than LSTM for this movie revi
 **Steps:**
 
 1.Setting dimensions for input, encoder and decoder.
+
 2.Using model to map input to its reconstruction.
+
 3.Using model to map input to its encoded representation.
+
 4.Creating the decoder layer.
+
 5.Compiling the model and training the data set.
+
 6.Introducing noise into the model.
+
 7.Fitting the autoencoder model and plotting the encoding and decoding.
 
 
