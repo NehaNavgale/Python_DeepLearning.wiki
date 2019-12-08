@@ -10,11 +10,11 @@
 
 ## INTRODUCTION:
 
-Deep Learning is a sub-category of machine learning. Deep learning has supervised, unsupervised, and reinforcement learning in it. In this report we will apply some basic concepts of Python and deep learning algorithms to solve some problems.
+Deep Learning is a sub-category of machine learning. Deep learning has supervised, unsupervised, and reinforcement learning in it. In this report we will apply some advance concepts deep learning algorithms like Logistic Regression, CNN, LSTM, RNN etc, to solve some problems.
 
 ## OBJECTIVE:
 
-Our objective is to use some concepts of Python such as Dictionary, Lists, Tuples, OOPs concept, web scrapping etc to solve some of the problems. Also we will be applying machine learning concepts such as classification, regression, clustering etc and will draw useful insights from data. Using above given concepts in Python and deep learning we will solve below given tasks:
+Our objective is to use machine learning concepts such as neural network, word embedding, autoencoders etc and will draw useful insights from data. Using above given concepts in Python and deep learning we will solve below given tasks:
 
 1. Build a Sequential model using keras to implement Linear Regression with any data set of your choice except the datasets being discussed in the class or used before
  
