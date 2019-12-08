@@ -228,13 +228,13 @@ Initially i have observed that CNN performs better than LSTM for this movie revi
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task7%20Screenshot1.PNG)
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task7%20screenshot2.PNG)
 
-
-
 ## CONCLUSION:
 
 We learned how to apply deep learning concepts and algorithms to draw beautiful insights from data and predict the  output. By performing all the tasks we got hands on experience on Python and deep learning concepts.
 
 ### Video: 
+Task 1, 2, 3: https://www.youtube.com/watch?v=7P_d-_tzAWA
+
 
 
 ### Github:
