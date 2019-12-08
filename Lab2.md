@@ -61,7 +61,7 @@ https://www.kaggle.com/prasunroy/natural-images
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_output.png)
 
-**TensorBoard: **
+**TensorBoard**
 
 ![](https://github.com/NehaNavgale/Python_DeepLearning/blob/master/Lab2/Documentation/Screenshots/Task_1_original.png)
 
@@ -233,8 +233,7 @@ Initially i have observed that CNN performs better than LSTM for this movie revi
 We learned how to apply deep learning concepts and algorithms to draw beautiful insights from data and predict the  output. By performing all the tasks we got hands on experience on Python and deep learning concepts.
 
 ### Video: 
-Task 1, 2, 3: https://www.youtube.com/watch?v=7P_d-_tzAWA
+**Task 1, 2, 3**: https://www.youtube.com/watch?v=7P_d-_tzAWA
 
 
-
-### Github:
+### Github: https://github.com/NehaNavgale/Python_DeepLearning/tree/master/Lab2
