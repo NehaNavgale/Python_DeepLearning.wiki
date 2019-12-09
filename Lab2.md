@@ -235,5 +235,7 @@ We learned how to apply deep learning concepts and algorithms to draw beautiful 
 ### Video: 
 **Task 1, 2, 3**: https://www.youtube.com/watch?v=7P_d-_tzAWA
 
+**Task 4 and 7**: https://www.loom.com/share/44968897890b481ca3a7584eafd43943
+
 
 ### Github: https://github.com/NehaNavgale/Python_DeepLearning/tree/master/Lab2
